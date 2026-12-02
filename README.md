@@ -1,4 +1,4 @@
-<a href="https://darmixista.dev"><img alt="Orlando Galvan Vargas — Software Engineer" src="./assets/header.svg" width="100%"></a>
+<img alt="Orlando Galvan Vargas — Software Engineer" src="./assets/header.svg" width="100%">
 
 <p align="center">
   <a href="https://darmixista.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.svg"><img alt="Portfolio — darmixista.dev" src="./assets/btn-portfolio-dark.svg" width="187"></picture></a>
