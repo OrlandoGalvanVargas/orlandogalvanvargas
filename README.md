@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img alt="Orlando Galván — Fullstack Developer" src="./assets/header-dark.svg" width="100%">
-</picture>
+<a href="https://darmixista.dev"><img alt="Orlando Galvan Vargas — Software Engineer" src="./assets/header.svg" width="100%"></a>
 
 <p align="center">
   <a href="https://darmixista.dev"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-darmixista.dev-2C5F8D?style=flat-square&labelColor=161B22"></a>
