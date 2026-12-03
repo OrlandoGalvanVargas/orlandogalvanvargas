@@ -6,7 +6,7 @@ from xml.sax.saxutils import escape
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from activity import (
-    BG, COL, DIM, INK, INK2, META, OUT, PAD, RULE, SANS, STROKE, W,
+    BG, DIM, INK, INK2, META, OUT, PAD, RULE, SANS, STROKE, W,
     Metric, fmt, load, stats, woff2,
 )
 
@@ -72,14 +72,15 @@ def render(data):
     q = lambda p: nz[min(len(nz) - 1, int(len(nz) * p))]
     cuts = (0, q(0.4), q(0.75))
 
-    gx0 = COL + KEY_W + 8
+    gx0 = PAD + KEY_W + 14
     gx1 = W - PAD
     cw = (gx1 - gx0) / n_weeks
 
     parts = []
     y = 62
     parts.append(f'<text class="sec" x="{PAD}" y="{y}">Activity</text>')
-    parts.append(f'<text class="title" x="{COL}" y="{y}">{escape(period)}</text>')
+    y += 32
+    parts.append(f'<text class="title" x="{PAD}" y="{y}">{escape(period)}</text>')
     parts.append(f'<text class="meta" x="{W - PAD}" y="{y}" text-anchor="end">{escape(summary)}</text>')
 
     loop_y = y + 24
@@ -131,7 +132,7 @@ def render(data):
         strong = any(m == w for m, _ in month_marks)
         parts.append(f'<rect x="{vx - .25:.2f}" y="{grid_y}" width=".5" height="{grid_h}" fill="{"#2A302D" if strong else "#151917"}"/>')
 
-    kx = COL
+    kx = PAD
     for r in range(7):
         ry = grid_y + r * ROW_H
         parts.append(f'<rect x="{kx}" y="{ry + .5}" width="{KEY_W}" height="{ROW_H - 1}" rx="2" fill="#E4E1DB"/>')
@@ -166,7 +167,7 @@ def render(data):
     vpeak = max(weeks) or 1
     parts.append(f'<rect x="{gx0}" y="{vel_y}" width="{gx1 - gx0}" height="{vel_h}" fill="#0A0C0B"/>')
     parts.append(f'<rect x="{gx0}" y="{vel_y + vel_h - .5}" width="{gx1 - gx0}" height=".5" fill="#2A302D"/>')
-    parts.append(f'<text class="lane" x="{COL}" y="{vel_y + vel_h / 2 + 4}">Velocity</text>')
+    parts.append(f'<text class="lane" x="{PAD}" y="{vel_y + vel_h / 2 + 4}">Velocity</text>')
     for w, v in enumerate(weeks):
         if v <= 0:
             continue
@@ -189,8 +190,8 @@ def render(data):
     parts.append(f'<g clip-path="url(#lane)"><rect class="wipe" x="{gx0}" y="{grid_y}" width="{gx1 - gx0 + 2:.2f}" height="{vel_y + vel_h - grid_y:.2f}" fill="{BG}"/></g>')
 
     ty = vel_y + vel_h + 46
-    parts.append(f'<rect x="{COL}" y="{ty - 26}" width="{W - PAD - COL}" height="1" fill="{RULE}"/>')
-    parts.append(f'<text class="lane" x="{COL}" y="{ty + 6}">Tracks</text>')
+    parts.append(f'<rect x="{PAD}" y="{ty - 26}" width="{W - PAD - PAD}" height="1" fill="{RULE}"/>')
+    parts.append(f'<text class="lane" x="{PAD}" y="{ty + 6}">Tracks</text>')
     m500 = Metric(500)
     widths = [m500.width(name, 13) + 6 + m400.width(f"{round(share * 100)}%", 12) for name, share in tracks]
     gap = max(14.0, ((gx1 - gx0) - sum(widths)) / max(1, len(tracks) - 1))
