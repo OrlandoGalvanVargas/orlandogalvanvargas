@@ -8,9 +8,6 @@
 </p>
 
 <img alt="Software engineer building web systems and mobile apps; Darmixista is the name I publish my personal projects under. Experience: Independent Developer at Darmixista (since May 2026), Fullstack Developer at LiveFree Emergency Response (Oct 2025 – Apr 2026), Mobile Developer at SITelecom (May – Aug 2022). Education: B.Eng. in Software Development & Management (2024 – 2026) and TSU in Multiplatform Software Development (2022 – 2024), Universidad Tecnológica de Tula-Tepeji." src="./assets/about.svg" width="100%">
-
-<br>
-
 <img alt="Tech stack. Web: React, Astro, Tailwind CSS, Vite, JavaScript, HTML & CSS. Mobile: Kotlin, Jetpack Compose, Android Studio. Services: C#, ASP.NET Core, Java, Spring Boot, Node.js. Data: SQL Server, MySQL, MongoDB, Firebase. Delivery: Git, GitHub Actions, Docker, Cloudflare, Netlify. Tooling: Visual Studio, VS Code, Postman." src="./assets/stack.svg" width="100%">
 
 <br>
