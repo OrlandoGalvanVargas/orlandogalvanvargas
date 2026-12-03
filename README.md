@@ -28,15 +28,8 @@
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sec-activity-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/sec-activity-light.svg"><img alt="05 Activity" src="./assets/sec-activity-dark.svg" width="100%"></picture>
+<img alt="Contribution activity over the last year" src="./assets/activity.svg" width="100%">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OrlandoGalvanVargas/OrlandoGalvanVargas/output-3d-contrib/profile-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OrlandoGalvanVargas/OrlandoGalvanVargas/output-3d-contrib/profile-light.svg">
-  <img alt="3D contribution calendar with yearly stats and languages" src="https://raw.githubusercontent.com/OrlandoGalvanVargas/OrlandoGalvanVargas/output-3d-contrib/profile-dark.svg" width="100%">
-</picture>
-
-<br>
 <br>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/quote-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/quote-light.svg"><img alt="Success isn't a destination; it's a path you keep building. Build with patience, grow through resilience — and when the road ends, draw a new one. — Orlando Galvan Vargas" src="./assets/quote-dark.svg" width="100%"></picture>
