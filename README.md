@@ -32,6 +32,4 @@
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/quote-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/quote-light.svg"><img alt="Success isn't a destination; it's a path you keep building. Build with patience, grow through resilience — and when the road ends, draw a new one. — Orlando Galvan Vargas" src="./assets/quote-dark.svg" width="100%"></picture>
-
-<p align="center"><sub><a href="https://darmixista.dev">darmixista.dev</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/orlandogalvan-dev">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:orlando.gal.var.05@gmail.com">orlando.gal.var.05@gmail.com</a></sub></p>
+https://github.com/user-attachments/assets/13a5ef3f-1d99-4684-9121-2e00dbe7a449
