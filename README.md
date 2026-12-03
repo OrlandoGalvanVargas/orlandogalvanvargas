@@ -1,9 +1,10 @@
 <img alt="Orlando Galvan Vargas — Software Engineer" src="./assets/header.svg" width="100%">
 
 <p align="center">
-  <a href="https://darmixista.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.svg"><img alt="Portfolio — darmixista.dev" src="./assets/btn-portfolio-dark.svg" width="187"></picture></a>
-  <a href="https://www.linkedin.com/in/orlandogalvan-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg"><img alt="LinkedIn" src="./assets/btn-linkedin-dark.svg" width="143"></picture></a>
-  <a href="mailto:orlando.gal.var.05@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg"><img alt="Email" src="./assets/btn-email-dark.svg" width="122"></picture></a>
+  <a href="https://darmixista.dev"><img alt="Portfolio" src="./assets/link-portfolio.svg" width="212"></a>
+  <a href="https://www.linkedin.com/in/orlandogalvan-dev"><img alt="LinkedIn" src="./assets/link-linkedin.svg" width="212"></a>
+  <a href="mailto:orlando.gal.var.05@gmail.com"><img alt="Email" src="./assets/link-email.svg" width="212"></a>
+  <a href="https://darmixista.dev/cv/orlando-galvan-cv-en.pdf"><img alt="Résumé" src="./assets/link-resume.svg" width="212"></a>
 </p>
 
 <br>
