@@ -191,15 +191,16 @@ def render(data):
     ty = vel_y + vel_h + 46
     parts.append(f'<rect x="{COL}" y="{ty - 26}" width="{W - PAD - COL}" height="1" fill="{RULE}"/>')
     parts.append(f'<text class="lane" x="{COL}" y="{ty + 6}">Tracks</text>')
-    tx = gx0
-    slot = (gx1 - gx0) / len(tracks)
+    m500 = Metric(500)
+    widths = [m500.width(name, 13) + 6 + m400.width(f"{round(share * 100)}%", 12) for name, share in tracks]
+    gap = max(14.0, ((gx1 - gx0) - sum(widths)) / max(1, len(tracks) - 1))
     maxshare = max(s for _, s in tracks)
-    for i, (name, share) in enumerate(tracks):
-        x = tx + i * slot
+    x = gx0
+    for i, ((name, share), w) in enumerate(zip(tracks, widths)):
         parts.append(f'<text class="trk" x="{x:.2f}" y="{ty}">{escape(name)}<tspan class="pct" dx="6">{round(share * 100)}%</tspan></text>')
-        bw = slot - 16
-        parts.append(f'<rect x="{x:.2f}" y="{ty + 10}" width="{bw:.2f}" height="3" rx="1.5" fill="#1C211F"/>')
-        parts.append(f'<rect class="meter" style="animation-delay:{2.6 + i * .08:.2f}s;transform-origin:{x:.2f}px 0" x="{x:.2f}" y="{ty + 10}" width="{bw * share / maxshare:.2f}" height="3" rx="1.5" fill="{INK if i == 0 else INK2 if i < 3 else "#6E7370"}"/>')
+        parts.append(f'<rect x="{x:.2f}" y="{ty + 10}" width="{w:.2f}" height="3" rx="1.5" fill="#1C211F"/>')
+        parts.append(f'<rect class="meter" style="animation-delay:{2.6 + i * .08:.2f}s;transform-origin:{x:.2f}px 0" x="{x:.2f}" y="{ty + 10}" width="{w * share / maxshare:.2f}" height="3" rx="1.5" fill="{INK if i == 0 else INK2 if i < 3 else "#6E7370"}"/>')
+        x += w + gap
     H = ty + 44
 
     span = gx1 - gx0 + 2
