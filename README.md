@@ -11,9 +11,7 @@
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sec-stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/sec-stack-light.svg"><img alt="03 Tech Stack" src="./assets/sec-stack-dark.svg" width="100%"></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg"><img alt="Tech stack: C#, .NET, ASP.NET Core, Java, Spring Boot, Node.js, React, JavaScript, Tailwind CSS, Vite, Astro, HTML5, CSS3, Kotlin, Jetpack Compose, Android Studio, SQL Server, MySQL, MongoDB, Firebase, Git, GitHub, GitHub Actions, Docker, Cloudflare, Netlify, Visual Studio, VS Code, Postman" src="./assets/stack-dark.svg" width="100%"></picture>
+<img alt="Tech stack. Web: React, Astro, Tailwind CSS, Vite, JavaScript, HTML & CSS. Mobile: Kotlin, Jetpack Compose, Android Studio. Services: C#, ASP.NET Core, Java, Spring Boot, Node.js. Data: SQL Server, MySQL, MongoDB, Firebase. Delivery: Git, GitHub Actions, Docker, Cloudflare, Netlify. Tooling: Visual Studio, VS Code, Postman." src="./assets/stack.svg" width="100%">
 
 <br>
 
