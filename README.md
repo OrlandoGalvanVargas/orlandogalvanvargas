@@ -15,28 +15,16 @@
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sec-projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/sec-projects-light.svg"><img alt="04 Featured Projects" src="./assets/sec-projects-dark.svg" width="100%"></picture>
+<img alt="Projects" src="./assets/projects-header.svg" width="100%">
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://9caeeece.facilityos-9er.pages.dev"><img alt="FacilityOS preview" src="./assets/facilityos.gif" width="100%"></a>
-      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-facilityos-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-facilityos-light.svg"><img alt="FacilityOS — Manages educational facilities at scale: districts, schools and staff, plus emergency security beacons, all behind role-based access control. Built with .NET 10, Clean Architecture, React, Ant Design, CI/CD." src="./assets/project-facilityos-dark.svg" width="100%"></picture>
-      <p>
-        <a href="https://9caeeece.facilityos-9er.pages.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-demo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-demo-light.svg"><img alt="FacilityOS live demo" src="./assets/btn-demo-dark.svg" width="151"></picture></a>
-        <a href="https://github.com/OrlandoGalvanVargas/facilityos"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-source-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-source-light.svg"><img alt="FacilityOS source code" src="./assets/btn-source-dark.svg" width="130"></picture></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://system-rrhh-plus.netlify.app/"><img alt="RH Plus preview" src="./assets/dashboard-rh.gif" width="100%"></a>
-      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-rhplus-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-rhplus-light.svg"><img alt="RH Plus — Brings the employee lifecycle into one place: administration, attendance tracking, performance reviews and recruitment workflows. Built with React, Vite, Tailwind CSS, REST API, JWT." src="./assets/project-rhplus-dark.svg" width="100%"></picture>
-      <p>
-        <a href="https://system-rrhh-plus.netlify.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-demo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-demo-light.svg"><img alt="RH Plus live demo" src="./assets/btn-demo-dark.svg" width="151"></picture></a>
-        <a href="https://github.com/OrlandoGalvanVargas/react-rrhh-plus-"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-source-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-source-light.svg"><img alt="RH Plus source code" src="./assets/btn-source-dark.svg" width="130"></picture></a>
-      </p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://darmix-tasking.pages.dev/"><img alt="Darmix Tasking — Project and task manager. Web, 2026." src="./assets/project-tasking.svg" width="32.5%"></a>
+  <a href="https://9caeeece.facilityos-9er.pages.dev/"><img alt="FacilityOS — Platform for school districts. Web, 2026." src="./assets/project-facilityos.svg" width="32.5%"></a>
+  <a href="https://system-rrhh-plus.netlify.app/"><img alt="RH Plus — Human resources system. Web, 2025." src="./assets/project-rhplus.svg" width="32.5%"></a>
+  <a href="https://darmixista.dev/darmixpet"><img alt="DarmixPet — A floating pet for screen time. Android, 2026." src="./assets/project-darmixpet.svg" width="32.5%"></a>
+  <a href="https://darmixista.dev/darmixfit"><img alt="DarmixFit — Strength training, set by set. Android, 2026." src="./assets/project-darmixfit.svg" width="32.5%"></a>
+  <a href="https://darmixista.dev/darmixnight"><img alt="DarmixNight — Locks your apps at bedtime. Android, 2026." src="./assets/project-darmixnight.svg" width="32.5%"></a>
+</p>
 
 <br>
 
