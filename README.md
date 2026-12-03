@@ -1,23 +1,13 @@
 <img alt="Orlando Galvan Vargas — Software Engineer" src="./assets/header.svg" width="100%">
 
 <p align="center">
-  <a href="https://darmixista.dev"><img alt="Portfolio" src="./assets/link-portfolio.svg" width="212"></a>
-  <a href="https://www.linkedin.com/in/orlandogalvan-dev"><img alt="LinkedIn" src="./assets/link-linkedin.svg" width="212"></a>
-  <a href="mailto:orlando.gal.var.05@gmail.com"><img alt="Email" src="./assets/link-email.svg" width="212"></a>
-  <a href="https://darmixista.dev/cv/orlando-galvan-cv-en.pdf"><img alt="Résumé" src="./assets/link-resume.svg" width="212"></a>
+  <a href="https://darmixista.dev"><img alt="Portfolio" src="./assets/link-portfolio.svg" width="24%"></a>
+  <a href="https://www.linkedin.com/in/orlandogalvan-dev"><img alt="LinkedIn" src="./assets/link-linkedin.svg" width="24%"></a>
+  <a href="mailto:orlando.gal.var.05@gmail.com"><img alt="Email" src="./assets/link-email.svg" width="24%"></a>
+  <a href="https://darmixista.dev/cv/orlando-galvan-cv-en.pdf"><img alt="Résumé" src="./assets/link-resume.svg" width="24%"></a>
 </p>
 
-<br>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sec-about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/sec-about-light.svg"><img alt="01 About" src="./assets/sec-about-dark.svg" width="100%"></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg"><img alt="Orlando Galvan Vargas: fullstack developer from Mexico focused on modernizing and automating processes with software built to scale, be maintained and last." src="./assets/about-dark.svg" width="100%"></picture>
-
-<br>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sec-experience-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/sec-experience-light.svg"><img alt="02 Experience" src="./assets/sec-experience-dark.svg" width="100%"></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/experience-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/experience-light.svg"><img alt="Fullstack Developer at LiveFree Emergency Response (Oct 2025 – Apr 2026); Mobile Developer at SITelecom (2022); B.Eng. in Software Development & Management, Universidad Tecnológica de Tula-Tepeji." src="./assets/experience-dark.svg" width="100%"></picture>
+<img alt="Software engineer building web systems and mobile apps; Darmixista is the name I publish my personal projects under. Experience: Independent Developer at Darmixista (since May 2026), Fullstack Developer at LiveFree Emergency Response (Oct 2025 – Apr 2026), Mobile Developer at SITelecom (May – Aug 2022). Education: B.Eng. in Software Development & Management (2024 – 2026) and TSU in Multiplatform Software Development (2022 – 2024), Universidad Tecnológica de Tula-Tepeji." src="./assets/about.svg" width="100%">
 
 <br>
 
